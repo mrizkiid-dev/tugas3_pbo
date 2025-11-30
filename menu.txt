@@ -1,0 +1,7 @@
+MAKANAN;padang;20000.0;berat
+MINUMAN;jasjus;1000.0;dingin
+DISKON;tahun baru;0;10000.0
+MAKANAN;bakwan;100000.0;gorengan
+MAKANAN;gehu;50000.0;gorengan
+MINUMAN;es teh;5000.0;dingin
+DISKON;tahun baru;0;5000.0

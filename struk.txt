@@ -1,0 +1,11 @@
+=== STRUK PESANAN ===
+- padang: Rp20000.0
+- jasjus: Rp1000.0
+- jasjus: Rp1000.0
+- jasjus: Rp1000.0
+- padang: Rp20000.0
+- gehu: Rp50000.0
+- bakwan: Rp100000.0
+- tahun baru (Potongan): -Rp5000.0
+---------------------
+Total Bayar: Rp188000.0
